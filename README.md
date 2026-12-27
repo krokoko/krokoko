@@ -20,6 +20,10 @@ I'm krokoko, A Senior AI Engineer working for Amazon Web Services. How to reach 
 
 Some projects I'm working on:
 
+- [Flint and fission](https://github.com/krokoko/flintandfission) ![GitHub Repo stars](https://img.shields.io/github/stars/krokoko/flintandfission)
+
+- [The verification lanscape](https://github.com/krokoko/verification-landscape) ![GitHub Repo stars](https://img.shields.io/github/stars/krokoko/verification-landscape)
+
 - [Cairn](https://github.com/krokoko/cairn) ![GitHub Repo stars](https://img.shields.io/github/stars/krokoko/cairn)
 
 - [Sample Autonomous Cloud Coding Agents on AWS](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents) ![GitHub Repo stars](https://img.shields.io/github/stars/aws-samples/sample-autonomous-cloud-coding-agents)
@@ -44,7 +48,7 @@ Some projects I'm working on:
 
 
 ## 📔 Blog posts
-
+- [The unit of work is changing](https://medium.com/@alain.krok/the-unit-of-work-is-changing-3abb0bd65319)
 - [Introducing Agent Plugins for AWS](https://aws.amazon.com/blogs/developer/introducing-agent-plugins-for-aws/)
 - [The customization stack for AI coding assistants](https://medium.com/@alain.krok/the-customization-stack-for-ai-coding-assistants-4013b501933c)
 - [Make your codebase AI ready](https://medium.com/@alain.krok/make-your-codebase-ai-ready-05d6a160f1d5)
